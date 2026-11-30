@@ -1,0 +1,16 @@
+condition,trial,elapsed_ms
+baseline,1,25955.842
+baseline,2,24551.215
+baseline,3,24757.356
+baseline,4,24852.358
+baseline,5,24655.616
+taskpolicy,1,4408.361
+taskpolicy,2,4367.871
+taskpolicy,3,4347.385
+taskpolicy,4,4333.382
+taskpolicy,5,4321.330
+nice,1,24481.820
+nice,2,24588.473
+nice,3,24867.380
+nice,4,26364.450
+nice,5,26157.843

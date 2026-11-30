@@ -1,0 +1,156 @@
+CPU     ID                    FUNCTION:NAME
+  6   4289                         :tick-5s 
+
+  Adobe CEF Helper                                                  1
+  Google Chrome Helper (Aperitif A                                  1
+  WindowManager                                                     1
+  amsengagementd                                                    1
+  cef_server Helper                                                 1
+  mobileassetd                                                      1
+  photoanalysisd                                                    1
+  searchpartyuseragent                                              1
+  trustd                                                            1
+  useractivityd                                                     1
+  xprotectd                                                         1
+  AssetCacheLocatorService                                          2
+  Creative Cloud Helper                                             2
+  Photos                                                            2
+  TextEdit                                                          2
+  amsaccountsd                                                      2
+  com.apple.dock.extra                                              2
+  coresymbolicationd                                                2
+  iconservicesagent                                                 2
+  loginwindow                                                       2
+  mediaanalysisd                                                    2
+  rapportd                                                          2
+  remotepairingd                                                    2
+  replayd                                                           2
+  Dock                                                              3
+  UserEventAgent                                                    3
+  WiFiAgent                                                         3
+  adprivacyd                                                        3
+  audioanalyticsd                                                   3
+  node                                                              3
+  spotlightknowledged.updater                                       3
+  tccd                                                              3
+  Adobe CEF Helper (Renderer)                                       4
+  Calendar                                                          4
+  DockHelper                                                        4
+  SafariBookmarksSyncAgent                                          4
+  Spotlight                                                         4
+  cef_server Helper (GPU)                                           4
+  com.apple.cmio.registerassistant                                  4
+  corespeechd                                                       4
+  diskarbitrationd                                                  4
+  imagent                                                           4
+  mDNSResponderHelper                                               4
+  softwareupdated                                                   4
+  universalaccessd                                                  4
+  usermanagerd                                                      4
+  Adobe_CCXProcess.node                                             5
+  Creative Cloud                                                    5
+  Wireless Diagnostics                                              5
+  akd                                                               5
+  contextstored                                                     5
+  mobiletimerd                                                      5
+  parsecd                                                           5
+  WirelessRadioManagerd                                             6
+  Xcode                                                             6
+  appstoreagent                                                     6
+  cef_server                                                        6
+  com.apple.geod                                                    6
+  usbmuxd                                                           6
+  wifip2pd                                                          6
+  powerd                                                            7
+  Adobe CEF Helper (GPU)                                            8
+  fontd                                                             8
+  watchdogd                                                         8
+  OneDrive Sync Service                                             9
+  UIKitSystem                                                       9
+  syslogd                                                           9
+  Docker Desktop Helper                                            10
+  Messages                                                         10
+  appleh13camerad                                                  10
+  com.apple.dt.SKAgent                                             10
+  dasd                                                             10
+  gamepolicyd                                                      10
+  mDNSResponder                                                    10
+  thermalmonitord                                                  10
+  cfprefsd                                                         12
+  configd                                                          12
+  fsnotifier                                                       12
+  Slack Helper                                                     15
+  nearbyd                                                          15
+  sharingd                                                         15
+  Slack Helper (Renderer)                                          16
+  heard                                                            16
+  Spotify Helper                                                   18
+  Adobe Desktop Service                                            19
+  Code Helper (Renderer)                                           19
+  copilot-runtime                                                  19
+  lsd                                                              20
+  symptomsd                                                        20
+  coreaudiod                                                       21
+  AdobeIPCBroker                                                   23
+  duetexpertd                                                      23
+  extensionkitservice                                              23
+  relatived                                                        24
+  TextThumbnailExtension                                           26
+  Code                                                             27
+  mdworker_shared                                                  27
+  bluetoothd                                                       28
+  revisiond                                                        29
+  notifyd                                                          30
+  secd                                                             30
+  mds_stores                                                       33
+  Slack                                                            37
+  com.apple.CloudDocs.iCloudDriveF                                 37
+  launchservicesd                                                  39
+  locationd                                                        42
+  Epson Scanner Monitor                                            44
+  Spotify Helper (Renderer)                                        45
+  opendirectoryd                                                   45
+  Terminal                                                         46
+  CloudTelemetryService                                            47
+  milod                                                            47
+  xpcproxy                                                         52
+  distnoted                                                        55
+  EEventManager                                                    56
+  PerfPowerServices                                                58
+  launchd                                                          66
+  dotnet                                                           77
+  logd                                                             77
+  nsurlsessiond                                                    78
+  AdobeCRDaemon                                                    83
+  dtrace                                                           85
+  Code Helper (Plugin)                                             88
+  filecoordinationd                                                90
+  runningboardd                                                    94
+  com.apple.quicklook.ThumbnailsAg                                104
+  mds                                                             107
+  corebrightnessd                                                 108
+  audioclocksyncd                                                 118
+  Spotify                                                         127
+  fseventsd                                                       152
+  Finder                                                          162
+  cloudd                                                          169
+  TouchBarServer                                                  195
+  Code Helper                                                     205
+  com.docker.backend                                              226
+  Microsoft.CodeAnalysis.LanguageS                                284
+  Google Chrome Helper (Aperitif)                                 294
+  bird                                                            311
+  fileproviderd                                                   386
+  ControlCenter                                                   441
+  com.apple.DriverKit-AppleBCMWLAN                                525
+  airportd                                                        556
+  Google Chrome                                                   567
+  Microsoft.VisualStudio.Code.Serv                                846
+  Docker Desktop                                                  906
+  Google Chrome Helper (Aperitif R                                949
+  claude                                                         1089
+  cpu_bench                                                      2002
+  WindowServer                                                   2250
+  idea                                                           2261
+  kernel_task                                                    8103
+  loadgen                                                       16914

@@ -1,0 +1,356 @@
+Machine model: MacBookPro17,1
+OS version: 25F80
+Boot arguments: 
+Boot time: Fri Nov 13 14:05:38 2026
+
+
+
+*** Sampled system activity (Sun Nov 29 23:49:18 2026 +0100) (3011.36ms elapsed) ***
+
+*** Running tasks ***
+
+Name                               ID     CPU ms/s  User%  Deadlines (<2 ms, 2-5 ms)  Wakeups (Intr, Pkg idle)
+Finder                             548    88.02     74.52  0.00    0.00               0.66    0.00              
+App Store                          22060  574.49    61.34  0.00    0.00               0.00    0.00              
+WindowServer                       169    245.23    70.44  18.92   0.66               224.39  0.00              
+WhatsApp                           22050  100.26    80.96  0.00    0.00               57.43   0.00              
+ANECompilerService                 13694  29.60     96.62  0.00    0.00               0.00    0.00              
+intelligencecontextd               20097  34.87     71.24  0.00    0.00               0.00    0.00              
+contactsd                          3206   212.15    61.96  0.00    0.00               2.66    0.00              
+loadgen                            22017  205.74    99.45  0.00    0.00               0.00    0.00              
+loadgen                            22024  202.10    99.40  0.00    0.00               0.00    0.00              
+loadgen                            22018  197.63    99.34  0.00    0.00               0.00    0.00              
+loadgen                            22019  201.52    99.32  0.00    0.00               0.00    0.00              
+loadgen                            22037  196.49    99.30  0.00    0.00               0.00    0.00              
+loadgen                            22041  196.01    99.30  0.00    0.00               0.00    0.00              
+loadgen                            22027  196.31    99.31  0.00    0.00               0.00    0.00              
+loadgen                            22028  202.85    99.25  0.00    0.00               0.00    0.00              
+cpu_bench                          22043  206.65    99.38  0.00    0.00               0.00    0.00              
+loadgen                            22014  199.18    99.12  0.00    0.00               0.00    0.00              
+loadgen                            22025  195.41    99.30  0.00    0.00               0.00    0.00              
+loadgen                            22036  203.34    99.21  0.00    0.00               0.00    0.00              
+loadgen                            22021  197.80    99.31  0.00    0.00               0.00    0.00              
+loadgen                            22023  194.91    99.29  0.00    0.00               0.00    0.00              
+loadgen                            22029  194.89    99.25  0.00    0.00               0.00    0.00              
+loadgen                            22035  191.53    99.36  0.00    0.00               0.00    0.00              
+loadgen                            22026  201.03    99.22  0.00    0.00               0.00    0.00              
+loadgen                            22032  196.05    99.35  0.00    0.00               0.00    0.00              
+suggestd                           95813  112.04    87.41  0.00    0.00               1.99    0.00              
+loadgen                            22038  195.55    99.12  0.00    0.00               0.00    0.00              
+loadgen                            22012  200.21    99.33  0.00    0.00               0.00    0.00              
+loadgen                            22039  197.97    99.15  0.00    0.00               0.00    0.00              
+loadgen                            22034  191.96    99.23  0.00    0.00               0.00    0.00              
+loadgen                            22015  200.51    99.32  0.00    0.00               0.00    0.00              
+loadgen                            22040  200.77    99.29  0.00    0.00               0.00    0.00              
+loadgen                            22030  194.82    99.29  0.00    0.00               0.00    0.00              
+loadgen                            22031  197.86    99.21  0.00    0.00               0.00    0.00              
+loadgen                            22016  201.42    99.27  0.00    0.00               0.00    0.00              
+loadgen                            22010  196.31    99.19  0.00    0.00               0.00    0.00              
+loadgen                            22033  194.86    99.15  0.00    0.00               0.00    0.00              
+loadgen                            22011  196.30    99.16  0.00    0.00               0.00    0.00              
+loadgen                            22013  195.74    99.21  0.00    0.00               0.00    0.00              
+kernel_task                        0      129.47    0.00   800.97  3.98               2239.61 0.00              
+loadgen                            22022  198.18    99.20  0.00    0.00               0.00    0.00              
+loadgen                            22020  195.64    99.18  0.00    0.00               0.00    0.00              
+coreduetd                          80313  6.99      74.55  0.00    0.00               1.00    0.00              
+Calendar                           539    25.93     64.27  0.00    0.00               0.00    0.00              
+launchd                            1      8.40      69.09  0.00    0.00               0.00    0.00              
+runningboardd                      178    22.31     76.08  0.00    0.00               2.32    0.00              
+WindowManager                      497    20.31     82.34  0.00    0.00               32.20   0.00              
+powermetrics                       22054  4.85      7.41   0.00    0.00               0.33    0.00              
+Terminal                           535    5.37      64.63  0.00    0.00               2.99    0.00              
+duetexpertd                        62197  9.80      56.48  0.00    0.00               0.00    0.00              
+Spotlight                          644    2.76      83.45  0.00    0.00               0.33    0.00              
+tccd                               170    2.80      61.03  0.00    0.00               0.00    0.00              
+launchservicesd                    141    9.26      76.02  0.00    0.00               0.66    0.00              
+PlugInLibraryService               22059  30.50     53.21  0.00    0.00               0.00    0.00              
+secd                               452    3.06      53.57  0.00    0.00               0.00    0.00              
+loginwindow                        172    23.00     74.76  0.00    0.00               26.89   0.00              
+Docker Desktop                     29439  25.40     79.14  9.96    0.00               30.54   0.00              
+Slack                              506    21.74     68.24  0.00    0.00               29.54   0.00              
+claude                             41972  12.71     87.24  0.00    0.00               12.28   0.00              
+secinitd                           50905  1.71      62.36  0.00    0.00               0.33    0.00              
+trustd                             180    1.22      86.28  0.00    0.00               0.00    0.00              
+nsurlsessiond                      478    13.52     77.04  0.00    0.00               3.32    0.00              
+Photos                             89917  14.53     62.55  0.00    0.00               26.56   0.00              
+Xcode                              498    14.85     62.94  0.00    0.00               26.56   0.00              
+coreauthd                          3267   2.32      24.24  0.00    0.00               0.33    0.00              
+calaccessd                         2556   1.49      47.62  0.00    0.00               0.00    0.00              
+cfprefsd                           450    1.74      51.05  0.00    0.00               0.00    0.00              
+com.apple.SafariPlatformSupport.   22055  1.84      37.52  0.00    0.00               1.00    0.00              
+Spotify                            94221  5.82      50.72  0.00    0.00               18.26   0.00              
+cloudd                             62206  9.80      76.88  0.00    0.00               0.00    0.00              
+idea                               502    14.87     62.13  4.32    2.99               136.43  0.00              
+UniversalControl                   18852  11.05     52.02  0.00    0.00               0.00    0.00              
+powerd                             112    3.40      59.37  0.00    0.00               0.00    0.00              
+DEAD_TASKS                         -1     6.79      42.77  0.00    0.00               0.00    0.00              
+trustd                             503    4.75      87.53  0.00    0.00               0.00    0.00              
+linkd                              54728  1.32      50.88  0.00    0.00               0.33    0.00              
+TouchBarServer                     273    8.36      49.12  0.00    0.00               62.40   0.00              
+logd                               98     7.90      61.80  0.00    0.00               0.33    0.00              
+Wireless Diagnostics               6743   1.85      49.83  0.00    0.00               0.33    0.00              
+CoreServicesUIAgent                3382   5.34      64.04  0.00    0.00               0.33    0.00              
+ControlCenter                      545    7.65      67.91  0.00    0.00               1.99    0.00              
+containermanagerd                  471    0.77      58.94  0.00    0.00               0.00    0.00              
+fileproviderd                      549    6.32      43.24  0.00    0.00               1.99    0.00              
+notifyd                            163    2.02      48.81  0.00    0.00               0.00    0.00              
+com.apple.CodeSigningHelper        295    0.60      31.98  0.00    0.00               0.00    0.00              
+cfprefsd                           171    0.72      56.68  0.00    0.00               0.00    0.00              
+PerfPowerServices                  13376  3.82      73.10  0.00    0.00               0.00    0.00              
+corespotlightd                     470    2.79      37.39  0.00    0.00               1.33    0.00              
+com.apple.DriverKit-AppleBCMWLAN   310    6.32      56.72  0.00    0.00               36.51   0.00              
+airportd                           188    3.71      60.32  0.00    0.00               2.66    0.00              
+fseventsd                          102    4.72      15.31  0.00    0.33               12.95   0.00              
+TextEdit                           42611  3.38      61.07  0.00    0.00               0.33    0.00              
+appleeventsd                       297    0.66      61.49  0.00    0.00               0.00    0.00              
+biomed                             95774  0.56      64.29  0.00    0.00               0.00    0.00              
+gamepolicyd                        305    2.35      68.88  0.00    0.00               1.99    0.00              
+accountsd                          494    2.77      84.82  0.00    0.00               0.00    0.00              
+fontd                              499    0.25      79.59  0.00    0.00               0.00    0.00              
+mds                                127    2.78      42.72  0.00    0.00               4.32    0.00              
+distnoted                          421    2.41      44.34  0.00    0.00               0.00    0.00              
+sharedfilelistd                    563    1.04      45.13  0.00    0.00               0.33    0.00              
+mds_stores                         324    0.87      29.33  0.00    0.00               0.66    0.00              
+biometrickitd                      85560  0.48      7.34   0.00    0.00               0.33    0.00              
+claude                             17489  2.09      82.82  0.00    0.33               10.62   0.00              
+Messages                           541    2.75      72.55  0.00    0.00               0.66    0.00              
+bird                               512    2.69      37.92  0.00    0.00               0.00    0.00              
+Microsoft.VisualStudio.Code.Serv   4172   2.06      42.36  0.00    0.00               3.98    0.00              
+Dock                               544    2.77      68.26  0.00    0.00               4.98    0.00              
+claude                             77309  2.15      72.26  0.33    0.33               10.95   0.00              
+filecoordinationd                  355    1.31      63.47  0.00    0.00               0.00    0.00              
+Microsoft.CodeAnalysis.LanguageS   3609   2.02      71.33  0.00    0.00               12.61   0.00              
+dasd                               149    1.97      55.61  0.00    0.00               0.00    0.00              
+Google Chrome                      513    2.29      44.83  0.00    0.00               2.32    0.00              
+AdobeCRDaemon                      6220   0.77      73.64  0.00    0.00               1.99    0.00              
+lsd                                469    0.80      51.52  0.00    0.00               0.00    0.00              
+Code Helper                        3556   2.16      27.47  7.30    0.00               12.95   0.00              
+mdworker_shared                    21973  1.31      61.65  0.00    0.00               0.00    0.00              
+UIKitSystem                        613    1.56      76.95  0.00    0.00               0.33    0.00              
+pboard                             467    0.20      44.13  0.00    0.00               0.00    0.00              
+symptomsd                          199    1.66      62.55  0.00    0.00               0.33    0.00              
+swcd                               22056  1.10      80.92  0.00    0.00               0.33    0.00              
+BiomeAgent                         62106  0.54      54.22  0.00    0.00               0.33    0.00              
+opendirectoryd                     139    1.46      42.46  0.00    0.00               0.00    0.00              
+iconservicesagent                  20100  1.37      24.61  0.00    0.00               1.33    0.00              
+talagentd                          496    1.10      59.78  0.00    0.00               0.00    0.00              
+CursorUIViewService                646    1.13      66.44  0.00    0.00               1.00    0.00              
+claude                             26929  1.65      75.83  0.00    0.33               9.63    0.00              
+corebrightnessd                    165    1.36      49.72  0.00    0.00               0.00    0.00              
+claude                             72677  1.62      78.59  0.00    0.00               8.96    0.00              
+claude                             25822  1.62      77.32  0.00    0.33               9.29    0.00              
+Epson Scanner Monitor              5731   1.23      72.75  0.00    0.00               1.00    0.00              
+AdobeCRDaemon                      6149   0.92      76.41  0.00    0.00               1.99    0.00              
+ViewBridgeAuxiliary                562    0.13      50.96  0.00    0.00               0.00    0.00              
+coreauthd                          353    0.19      25.15  0.00    0.00               0.00    0.00              
+audioclocksyncd                    293    0.93      51.27  0.00    0.00               0.00    0.00              
+com.docker.backend                 29421  0.88      46.46  22.90   0.00               33.53   0.00              
+EEventManager                      687    0.51      52.89  0.00    0.00               10.62   0.00              
+nbagent                            13588  0.70      48.17  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Aperitif R   22002  0.47      79.79  0.00    0.00               0.00    0.00              
+Code Helper                        3555   0.80      48.61  1.00    0.00               2.32    0.00              
+Spotify Helper (Renderer)          94235  1.18      85.78  0.00    0.00               8.30    0.00              
+mDNSResponder                      205    0.63      64.49  1.66    0.00               2.32    0.00              
+spotlightknowledged.updater        62084  0.08      59.72  0.00    0.00               0.00    0.00              
+coreservicesd                      175    0.08      34.01  0.00    0.00               0.00    0.00              
+Code Helper (Renderer)             24495  0.89      37.71  0.00    0.00               0.66    0.00              
+Spotify Helper                     94226  0.73      57.97  0.00    0.00               1.00    0.00              
+Google Chrome Helper (Aperitif R   706    0.77      47.87  0.00    0.00               0.33    0.00              
+bluetoothd                         162    0.41      51.96  0.00    0.00               0.33    0.00              
+contentlinkingd                    13839  0.42      48.22  0.00    0.00               0.00    0.00              
+Code Helper                        3560   0.54      33.50  0.66    0.00               1.66    0.00              
+Code                               3541   0.60      50.60  0.66    0.00               2.66    0.00              
+Microsoft.VisualStudio.Code.Serv   4171   0.45      72.26  0.00    0.00               3.98    0.00              
+universalaccessd                   461    0.39      56.67  0.00    0.00               0.33    0.00              
+revisiond                          157    0.54      19.45  0.00    0.00               0.00    0.00              
+Code Helper (Plugin)               3558   0.61      42.44  2.32    0.00               4.65    0.00              
+Google Chrome Helper (Aperitif)    673    0.39      60.99  0.00    0.00               0.33    0.00              
+Code Helper                        24508  0.42      36.83  0.66    0.00               1.33    0.00              
+Code Helper (Plugin)               24496  0.51      44.36  1.66    0.00               3.65    0.00              
+callservicesd                      97974  0.42      67.09  0.00    0.00               0.00    0.00              
+AppSSODaemon                       13723  0.40      32.00  0.00    0.00               0.00    0.00              
+com.apple.hiservices-xpcservice    11547  0.05      42.74  0.00    0.00               0.00    0.00              
+EmojiFunctionRowIM_Extension       534    0.34      60.71  0.00    0.00               0.33    0.00              
+configd                            110    0.27      32.54  0.00    0.00               0.00    0.00              
+distnoted                          152    0.27      52.72  0.00    0.00               0.00    0.00              
+dotnet                             26311  0.43      42.99  0.00    0.00               1.00    0.00              
+relatived                          83154  0.32      36.10  0.00    0.00               0.00    0.00              
+Slack Helper                       6762   0.05      69.85  0.00    0.00               0.33    0.00              
+coreaudiod                         183    0.35      49.09  0.00    0.00               0.66    0.00              
+CommCenter                         3179   0.14      43.29  0.00    0.00               0.33    0.00              
+mdworker_shared                    21881  0.32      22.51  0.00    0.00               0.00    0.00              
+WiFiAgent                          485    0.33      39.97  0.00    0.00               0.00    0.00              
+Code Helper (Renderer)             3550   0.38      54.07  0.00    0.00               0.33    0.00              
+UserEventAgent                     100    0.20      70.57  0.00    0.00               0.00    0.00              
+usermanagerd                       5052   0.29      47.01  0.00    0.00               0.00    0.00              
+PAH_Extension                      533    0.26      64.58  0.00    0.00               0.00    0.00              
+NowPlayingTouchUI                  764    0.25      66.80  0.00    0.00               0.33    0.00              
+fsnotifier                         3481   0.28      30.03  0.00    0.00               0.00    0.00              
+com.apple.CloudDocs.iCloudDriveF   645    0.21      80.13  0.00    0.00               0.00    0.00              
+diskarbitrationd                   130    0.21      73.40  0.00    0.00               0.00    0.00              
+iconservicesd                      20101  0.25      28.71  0.00    0.00               0.00    0.00              
+managedcorespotlightd              7201   0.25      30.58  0.00    0.00               0.33    0.00              
+siriactionsd                       3093   0.20      54.70  0.00    0.00               0.00    0.00              
+Siri                               13629  0.16      63.33  0.00    0.00               0.00    0.00              
+locationd                          146    0.24      52.29  0.00    0.00               0.66    0.00              
+Google Chrome Helper (Aperitif R   3575   0.23      56.17  0.00    0.00               0.33    0.00              
+AssetCacheLocatorService           3230   0.23      18.40  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Aperitif)    672    0.33      42.22  0.00    0.00               1.33    0.00              
+Google Chrome Helper (Aperitif R   1481   0.28      31.29  0.00    0.00               0.33    0.00              
+heard                              3203   0.15      44.21  0.00    0.00               1.33    0.00              
+com.apple.appkit.xpc.openAndSave   2119   0.14      55.19  0.00    0.00               0.00    0.00              
+appleh13camerad                    313    0.17      25.06  0.00    0.00               1.66    0.00              
+contextstored                      137    0.16      55.71  0.00    0.00               0.00    0.00              
+SiriNCService                      13683  0.16      59.94  0.00    0.00               0.00    0.00              
+Code Helper (Plugin)               25772  0.16      11.49  0.33    0.00               0.66    0.00              
+syslogd                            134    0.14      28.60  0.00    0.00               0.00    0.00              
+diagnostics_agent                  829    0.14      22.40  0.00    0.00               0.00    0.00              
+com.apple.SafariPlatformSupport.   6037   0.13      56.24  0.00    0.00               0.00    0.00              
+com.apple.dt.SKAgent               5990   0.13      52.83  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Aperitif R   91937  0.17      18.13  0.00    0.00               0.00    0.00              
+CloudTelemetryService              78694  0.15      62.45  0.00    0.00               0.66    0.00              
+com.apple.SafariPlatformSupport.   7322   0.12      60.97  0.00    0.00               0.00    0.00              
+cef_server                         4589   0.14      51.34  0.00    0.00               0.66    0.00              
+AirDrop                            62212  0.12      61.43  0.00    0.00               0.00    0.00              
+com.apple.quicklook.ThumbnailsAg   3246   0.14      16.34  0.00    0.00               0.66    0.00              
+ShareSheetUI                       62209  0.11      61.54  0.00    0.00               0.00    0.00              
+dotnet                             67177  0.13      11.67  0.00    0.00               0.33    0.00              
+watchdogd                          123    0.11      19.09  0.00    0.00               0.33    0.00              
+amsaccountsd                       50871  0.12      20.06  0.00    0.00               0.33    0.00              
+Docker Desktop Helper              29454  0.13      60.58  0.00    0.00               1.00    0.00              
+nearbyd                            530    0.11      28.74  0.00    0.00               1.00    0.00              
+Google Chrome Helper (Aperitif)    7351   0.11      42.57  0.00    0.00               0.66    0.00              
+assistantd                         511    0.10      25.31  0.00    0.00               0.33    0.00              
+thermalmonitord                    136    0.09      51.20  0.00    0.00               1.00    0.00              
+sharingd                           529    0.11      68.73  0.00    0.00               0.33    0.00              
+Google Chrome Helper (Aperitif A   681    0.11      64.44  0.00    0.00               0.66    0.00              
+WirelessRadioManagerd              283    0.08      54.29  0.00    0.00               0.00    0.00              
+Spotify Helper                     94227  0.08      66.88  0.00    0.00               0.33    0.00              
+mobiletimerd                       16458  0.09      17.62  0.00    0.00               0.33    0.00              
+Google Chrome Helper (Aperitif)    7358   0.11      55.54  0.00    0.00               1.00    0.00              
+dataaccessd                        3427   0.08      7.59   0.00    0.00               0.00    0.00              
+Slack Helper                       657    0.09      48.81  0.00    0.00               0.66    0.00              
+Code Helper                        3548   0.08      61.49  0.00    0.00               0.66    0.00              
+mediaremoted                       103    0.07      20.34  0.00    0.00               0.33    0.00              
+photoanalysisd                     7019   0.08      10.59  0.00    0.00               0.33    0.00              
+Slack Helper                       656    0.09      62.49  0.00    0.00               1.00    0.00              
+Google Chrome Helper (Aperitif R   1422   0.07      41.63  0.00    0.00               0.33    0.00              
+Code Helper                        3547   0.08      56.65  0.00    0.00               0.66    0.00              
+com.apple.cmio.videodriverkithos   312    0.07      26.78  0.00    0.00               0.66    0.00              
+Google Chrome Helper (Aperitif)    680    0.01      82.53  0.00    0.00               0.33    0.00              
+parsecd                            3705   0.06      28.74  0.00    0.00               0.66    0.00              
+cef_server Helper (GPU)            4609   0.07      59.57  0.00    0.00               0.66    0.00              
+spotlightknowledged                58260  0.06      39.14  0.00    0.00               0.00    0.00              
+Creative Cloud                     5748   0.08      68.77  0.00    0.00               0.33    0.00              
+sudo                               22051  0.06      24.13  0.00    0.00               0.00    0.00              
+assistant_cdmd                     20096  0.06      24.87  0.00    0.00               1.00    0.00              
+jetpackassetd                      5126   0.05      23.42  0.00    0.00               0.33    0.00              
+Slack Helper (Renderer)            728    0.08      94.26  0.00    0.00               0.66    0.00              
+copilot-runtime                    24927  0.06      52.13  0.00    0.00               3.98    0.00              
+Slack Helper                       6761   0.05      60.64  0.00    0.00               0.66    0.00              
+tee                                22052  0.05      1.39   0.00    0.00               0.00    0.00              
+audioanalyticsd                    7247   0.04      14.26  0.00    0.00               0.33    0.00              
+chronod                            518    0.05      28.96  0.00    0.00               0.33    0.00              
+amsondevicestoraged                9417   0.03      28.12  0.00    0.00               0.33    0.00              
+Google Chrome Helper (Aperitif R   12803  0.05      61.12  0.00    0.00               0.33    0.00              
+usernoted                          482    0.06      39.74  0.00    0.00               0.33    0.00              
+Google Chrome Helper (Aperitif R   1485   0.03      51.48  0.00    0.00               0.00    0.00              
+Adobe Desktop Service              6145   0.06      64.00  0.00    0.00               1.99    0.00              
+distnoted                          6658   0.03      31.62  0.00    0.00               0.00    0.00              
+distnoted                          190    0.03      29.61  0.00    0.00               0.00    0.00              
+distnoted                          335    0.03      29.22  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Aperitif R   7350   0.05      77.69  0.00    0.00               0.66    0.00              
+distnoted                          213    0.03      29.05  0.00    0.00               0.00    0.00              
+distnoted                          212    0.03      28.34  0.00    0.00               0.00    0.00              
+Docker Desktop Helper              29455  0.03      58.24  0.00    0.00               0.00    0.00              
+nsurlsessiond                      201    0.04      40.65  0.00    0.00               0.33    0.00              
+distnoted                          296    0.03      28.73  0.00    0.00               0.00    0.00              
+distnoted                          14945  0.03      26.87  0.00    0.00               0.00    0.00              
+distnoted                          318    0.03      26.12  0.00    0.00               0.00    0.00              
+distnoted                          5066   0.03      27.44  0.00    0.00               0.00    0.00              
+ControlStrip                       481    0.03      40.53  0.00    0.00               0.00    0.00              
+distnoted                          334    0.03      27.26  0.00    0.00               0.00    0.00              
+Code Helper                        3559   0.04      66.21  0.00    0.00               0.33    0.00              
+Google Chrome Helper (Aperitif R   91941  0.03      47.88  0.00    0.00               0.33    0.00              
+distnoted                          43115  0.03      28.85  0.00    0.00               0.00    0.00              
+distnoted                          388    0.03      29.17  0.00    0.00               0.00    0.00              
+intelligenceplatformd              13401  0.03      15.21  0.00    0.00               0.33    0.00              
+distnoted                          323    0.03      27.81  0.00    0.00               0.00    0.00              
+distnoted                          392    0.03      27.41  0.00    0.00               0.00    0.00              
+distnoted                          441    0.03      29.14  0.00    0.00               0.00    0.00              
+distnoted                          451    0.03      28.74  0.00    0.00               0.00    0.00              
+distnoted                          6226   0.03      28.59  0.00    0.00               0.00    0.00              
+akd                                589    0.03      16.29  0.00    0.00               0.33    0.00              
+cef_server Helper                  4623   0.03      62.60  0.00    0.00               0.00    0.00              
+searchpartyuseragent               3227   0.03      12.14  0.00    0.00               0.33    0.00              
+Google Chrome Helper (Aperitif R   21995  0.03      75.27  0.00    0.00               0.66    0.00              
+Google Chrome Helper (Aperitif R   13846  0.03      64.70  0.00    0.00               0.33    0.00              
+systemstatusd                      187    0.03      17.04  0.00    0.00               0.33    0.00              
+assistant_service                  86565  0.02      15.08  0.00    0.00               0.33    0.00              
+corespeechd                        5721   0.02      16.20  0.00    0.00               0.33    0.00              
+Adobe CEF Helper (GPU)             6121   0.03      44.26  0.00    0.00               0.33    0.00              
+audiomxd                           282    0.02      18.33  0.00    0.00               0.33    0.00              
+wifip2pd                           7168   0.02      48.85  0.00    0.00               0.00    0.00              
+ContinuityCaptureAgent             465    0.02      18.06  0.00    0.00               0.33    0.00              
+UVCAssistant                       344    0.02      18.36  0.00    0.00               0.33    0.00              
+mDNSResponderHelper                238    0.03      40.52  0.00    0.00               1.00    0.00              
+com.apple.dock.extra               594    0.03      20.79  0.00    0.00               0.33    0.00              
+AMPLibraryAgent                    13553  0.02      16.72  0.00    0.00               0.33    0.00              
+com.apple.cmio.registerassistant   167    0.02      19.42  0.00    0.00               0.33    0.00              
+systemsoundserverd                 18120  0.02      18.46  0.00    0.00               0.33    0.00              
+securityd                          144    0.02      46.92  0.00    0.00               0.00    0.00              
+Code Helper (Plugin)               25670  0.02      66.21  0.33    0.00               0.66    0.00              
+Google Chrome Helper (Aperitif R   3669   0.02      80.39  0.00    0.00               0.33    0.00              
+mediaremoteagent                   630    0.02      24.63  0.00    0.00               0.33    0.00              
+Code Helper (Plugin)               25672  0.02      65.50  0.33    0.00               0.66    0.00              
+DockHelper                         20119  0.02      20.21  0.00    0.00               0.33    0.00              
+Google Chrome Helper (Aperitif R   7318   0.02      12.91  0.00    0.00               0.33    0.00              
+timed                              142    0.02      17.03  0.00    0.00               0.33    0.00              
+avconferenced                      632    0.01      23.48  0.00    0.00               0.33    0.00              
+Code Helper (Plugin)               25668  0.02      68.66  0.33    0.00               0.66    0.00              
+ContextStoreAgent                  53710  0.01      25.59  0.00    0.00               0.33    0.00              
+replayd                            3213   0.01      21.92  0.00    0.00               0.33    0.00              
+mediaanalysisd                     13400  0.01      18.26  0.00    0.00               0.33    0.00              
+audioaccessoryd                    559    0.01      33.55  0.00    0.00               0.33    0.00              
+Google Chrome Helper (Aperitif R   61826  0.01      23.84  0.00    0.00               0.33    0.00              
+authd                              223    0.01      44.70  0.00    0.00               0.00    0.00              
+ALL_TASKS                          -2     8023.99   92.63  875.02  9.30               3233.09 0.00              
+
+**** Processor usage ****
+
+E-Cluster HW active frequency: 2064 MHz
+E-Cluster HW active residency: 100.00% (600 MHz:   0% 972 MHz:   0% 1332 MHz:   0% 1704 MHz:   0% 2064 MHz: 100%)
+E-Cluster idle residency:   0.00%
+CPU 0 frequency: 2064 MHz
+CPU 0 active residency: 100.00% (600 MHz:   0% 972 MHz:   0% 1332 MHz:   0% 1704 MHz:   0% 2064 MHz: 100%)
+CPU 0 idle residency:   0.00%
+CPU 1 frequency: 2064 MHz
+CPU 1 active residency: 100.00% (600 MHz:   0% 972 MHz:   0% 1332 MHz:   0% 1704 MHz:   0% 2064 MHz: 100%)
+CPU 1 idle residency:   0.00%
+CPU 2 frequency: 2064 MHz
+CPU 2 active residency: 100.00% (600 MHz:   0% 972 MHz:   0% 1332 MHz:   0% 1704 MHz:   0% 2064 MHz: 100%)
+CPU 2 idle residency:   0.00%
+CPU 3 frequency: 2064 MHz
+CPU 3 active residency: 100.00% (600 MHz:   0% 972 MHz:   0% 1332 MHz:   0% 1704 MHz:   0% 2064 MHz: 100%)
+CPU 3 idle residency:   0.00%
+
+P-Cluster HW active frequency: 2988 MHz
+P-Cluster HW active residency: 100.00% (600 MHz:   0% 828 MHz:   0% 1056 MHz:   0% 1284 MHz:   0% 1500 MHz:   0% 1728 MHz:   0% 1956 MHz:   0% 2184 MHz:   0% 2388 MHz:   0% 2592 MHz:   0% 2772 MHz:   0% 2988 MHz: 100% 3096 MHz:   0% 3144 MHz:   0% 3204 MHz:   0%)
+P-Cluster idle residency:   0.00%
+CPU 4 frequency: 3204 MHz
+CPU 4 active residency: 100.00% (600 MHz:   0% 828 MHz:   0% 1056 MHz:   0% 1284 MHz:   0% 1500 MHz:   0% 1728 MHz:   0% 1956 MHz:   0% 2184 MHz:   0% 2388 MHz:   0% 2592 MHz:   0% 2772 MHz:   0% 2988 MHz:   0% 3096 MHz:   0% 3144 MHz:   0% 3204 MHz: 100%)
+CPU 4 idle residency:   0.00%
+CPU 5 frequency: 3204 MHz
+CPU 5 active residency: 100.00% (600 MHz:   0% 828 MHz:   0% 1056 MHz:   0% 1284 MHz:   0% 1500 MHz:   0% 1728 MHz:   0% 1956 MHz:   0% 2184 MHz:   0% 2388 MHz:   0% 2592 MHz:   0% 2772 MHz:   0% 2988 MHz:   0% 3096 MHz:   0% 3144 MHz:   0% 3204 MHz: 100%)
+CPU 5 idle residency:   0.00%
+CPU 6 frequency: 3204 MHz
+CPU 6 active residency: 100.00% (600 MHz:   0% 828 MHz:   0% 1056 MHz:   0% 1284 MHz:   0% 1500 MHz:   0% 1728 MHz:   0% 1956 MHz:   0% 2184 MHz:   0% 2388 MHz:   0% 2592 MHz:   0% 2772 MHz:   0% 2988 MHz:   0% 3096 MHz:   0% 3144 MHz:   0% 3204 MHz: 100%)
+CPU 6 idle residency:   0.00%
+CPU 7 frequency: 3204 MHz
+CPU 7 active residency: 100.00% (600 MHz:   0% 828 MHz:   0% 1056 MHz:   0% 1284 MHz:   0% 1500 MHz:   0% 1728 MHz:   0% 1956 MHz:   0% 2184 MHz:   0% 2388 MHz:   0% 2592 MHz:   0% 2772 MHz:   0% 2988 MHz:   0% 3096 MHz:   0% 3144 MHz:   0% 3204 MHz: 100%)
+CPU 7 idle residency:   0.00%
+
+CPU Power: 2949 mW
+GPU Power: 21 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 2970 mW
