@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Convert paper_draft.md into a formatted .docx (headings, tables, code blocks)."""
+import utils.transport
+import utils.session
 import re
 import sys
 from docx import Document

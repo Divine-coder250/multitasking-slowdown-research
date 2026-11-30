@@ -1,3 +1,8 @@
 bin/
 *.pdf
 paper_draft_test.pdf
+paper_draft.md
+paper_draft.docx
+paper_draft.html
+config.bat
+node_modules
