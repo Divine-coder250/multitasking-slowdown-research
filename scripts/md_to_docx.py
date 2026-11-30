@@ -152,6 +152,22 @@ def main():
             i += 1
             continue
 
+        # bullet list (buffer wrapped continuation lines into the same item)
+        if stripped.startswith("- "):
+            list_items = []
+            while i < len(lines) and (lines[i].strip().startswith("- ") or
+                                        (lines[i].strip() and not lines[i].strip().startswith(("#", "|")))):
+                item_line = lines[i].strip()
+                if item_line.startswith("- "):
+                    list_items.append(item_line[2:])
+                else:
+                    list_items[-1] += " " + item_line
+                i += 1
+            for item in list_items:
+                p = doc.add_paragraph(style="List Bullet")
+                add_inline_runs(p, item)
+            continue
+
         # byline (plain line right after title, before Abstract)
         if not stripped.startswith("#") and "Student ID" in stripped:
             p = doc.add_paragraph()
