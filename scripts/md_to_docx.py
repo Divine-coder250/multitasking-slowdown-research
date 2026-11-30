@@ -3,8 +3,10 @@
 import re
 import sys
 from docx import Document
-from docx.shared import Pt, Inches
+from docx.shared import Pt, Inches, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
+
+BLACK = RGBColor(0, 0, 0)
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "paper_draft.md"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "paper_draft.docx"
@@ -65,6 +67,9 @@ def main():
     style = doc.styles["Normal"]
     style.font.name = "Times New Roman"
     style.font.size = Pt(12)
+    style.font.color.rgb = BLACK
+    for heading_style in ["Heading 1", "Heading 2", "Heading 3"]:
+        doc.styles[heading_style].font.color.rgb = BLACK
 
     lines = raw.split("\n")
     i = 0

@@ -5,11 +5,11 @@ Divine ITANGAMAHORO (Student ID: 81808)
 ## Abstract
 
 Most people assume that a computer slowing down once too many apps or browser tabs are open means
-it needs more RAM. This project puts that assumption to the test on an Apple M1 laptop, using a
+it needs more RAM. I put that assumption to the test on my own Apple M1 laptop, using a
 cache-sensitive CPU-bound benchmark, an I/O-bound benchmark, and a background-load generator that
-stands in for extra open applications. Wall-clock latency was measured across seven escalating
-background-load levels, from 0 to 32 processes on an 8-core machine, and compared against a simple
-model of CPU time-sharing. `dtrace` and `powermetrics` were then used to capture scheduling and
+stands in for extra open applications. I measured wall-clock latency across seven escalating
+background-load levels, from 0 to 32 processes on an 8-core machine, and compared it against a
+simple model of CPU time-sharing. I then used `dtrace` and `powermetrics` to capture scheduling and
 power data at three representative levels. The CPU-bound benchmark slowed by nearly six times
 under heavy load, while the I/O-bound benchmark barely changed at all. Once background load
 exceeded the machine's core count, the slowdown beyond what simple time-sharing predicts settled
@@ -47,11 +47,10 @@ or context-switching overhead as the scheduler divides a fixed number of cores a
 processes. These are not interchangeable: each implies a different fix, and "just add more RAM"
 only helps if memory pressure is actually the problem.
 
-This project tests that question directly, on the author's own Apple M1 laptop, a reasonably
-representative example of the heterogeneous Performance/Efficiency-core design now common in
-consumer hardware. Rather than assuming an explanation, it treats the cause of multitasking
-slowdown as something to measure, then asks: once a cause is identified, does fixing it
-specifically beat a generic intervention?
+I test that question directly, on my own Apple M1 laptop, a reasonably representative example of
+the heterogeneous Performance/Efficiency-core design now common in consumer hardware. Rather than
+assuming an explanation, I treat the cause of multitasking slowdown as something to measure, then
+ask: once a cause is identified, does fixing it specifically beat a generic intervention?
 
 The project has two parts. The first is diagnostic: measure how a CPU-bound and an I/O-bound
 workload each respond as background processes increase from zero to well past the core count,
@@ -62,15 +61,15 @@ project past description into the "investigate and address" territory expected o
 research.
 
 The rest of the paper is organized as follows. Section 2 describes the benchmarks, the
-background-load generator, and the profiling and mitigation tools used to capture scheduling
+background-load generator, and the profiling and mitigation tools I used to capture scheduling
 behavior. Section 3 presents the escalating-load results, the scheduling data that explains them,
 and the mitigation experiment. Section 4 discusses what these findings mean, including why they
-are specific to Apple Silicon's scheduling model, and is upfront about the project's limitations.
+are specific to Apple Silicon's scheduling model, and I am upfront about the project's limitations.
 Section 5 concludes.
 
 ## 2. Methodology
 
-All experiments ran on a single Apple M1 MacBook Pro (4 Performance cores, 4 Efficiency cores,
+I ran all experiments on a single Apple M1 MacBook Pro (4 Performance cores, 4 Efficiency cores,
 macOS), a representative example of the heterogeneous hardware described in Section 1. Two
 benchmarks and one background-load generator, all written in C and compiled with `clang -O2`,
 formed the basis of every experiment.
@@ -85,21 +84,21 @@ asymmetry between the two rather than affecting both equally. The background-loa
 (`loadgen`) runs the same pointer-chasing workload continuously, one process per simulated open
 app/tab, until terminated.
 
-The diagnostic phase escalated background load across seven levels (0, 2, 4, 8, 16, 24, 32
+In the diagnostic phase, I escalated background load across seven levels (0, 2, 4, 8, 16, 24, 32
 `loadgen` processes, bracketing the 8-core count), running 5 trials per benchmark at each level and
-logging wall-clock latency (`scripts/run_experiment.sh`). Observed slowdown was compared against a
-naive CPU-time-sharing model, `max(1, (level+1)/8)`, to separate ordinary time-division from any
-extra architectural cost.
+logging wall-clock latency (`scripts/run_experiment.sh`). I then compared the observed slowdown
+against a naive CPU-time-sharing model, `max(1, (level+1)/8)`, to separate ordinary time-division
+from any extra architectural cost.
 
-To find out what that additional cost actually consists of, three load levels spanning the
-diagnostic curve (0, 8, 32) were chosen for direct scheduling instrumentation: `sudo dtrace`,
-counting how many times `cpu_bench` and the competing `loadgen` processes were dispatched onto a
-CPU core within a fixed 5-second window (`sched:::on-cpu`), and `sudo powermetrics`, recording
-per-cluster CPU core residency and power draw (`scripts/capture_profile.sh`).
+To find out what that additional cost actually consists of, I picked three load levels spanning the
+diagnostic curve (0, 8, 32) for direct scheduling instrumentation: `sudo dtrace`, counting how many
+times `cpu_bench` and the competing `loadgen` processes were dispatched onto a CPU core within a
+fixed 5-second window (`sched:::on-cpu`), and `sudo powermetrics`, recording per-cluster CPU core
+residency and power draw (`scripts/capture_profile.sh`).
 
-A mitigation phase (Phase 2) then tested whether demoting the background `loadgen` processes,
-leaving `cpu_bench` untouched, could recover lost performance at the heaviest level (32). Three
-conditions were compared, 5 trials each: normal launch (baseline), `taskpolicy -c background` (a
+I then ran a mitigation phase (Phase 2) to test whether demoting the background `loadgen`
+processes, leaving `cpu_bench` untouched, could recover lost performance at the heaviest level
+(32). I compared three conditions, 5 trials each: normal launch (baseline), `taskpolicy -c background` (a
 QoS clamp steering processes toward Efficiency cores and the lowest tier), and `nice -n 19`
 (classic priority demotion), via `scripts/run_mitigation.sh`. Neither tool needed elevated
 privileges, since both only reduce a process's own resource claim; the scheduling-instrumentation
@@ -128,7 +127,7 @@ barely moves (1.0-1.13x baseline). That asymmetry is the first clue the slowdown
 scheduling phenomenon rather than a general system-wide effect, since memory pressure or swapping
 would be expected to slow I/O-bound work too.
 
-To check whether this is simply CPU time split among more processes, the slowdown was compared
+To check whether this is simply CPU time split among more processes, I compared the slowdown
 against a naive CPU-time-sharing model, `naive(level) = max(1, (level + 1) / 8)`, for this 8-core
 machine. Table 2 shows the resulting "excess factor": observed slowdown divided by this
 prediction.
@@ -176,8 +175,8 @@ measured directly via hardware cache-miss counters (see limitations in Section 4
 
 ### 3.3 Mitigation results
 
-Phase 2 tested whether demoting the 32 background `loadgen` processes (leaving the benchmark
-untouched) could recover this lost performance. Three conditions were compared at load level 32,
+In Phase 2, I tested whether demoting the 32 background `loadgen` processes (leaving the benchmark
+untouched) could recover this lost performance. I compared three conditions at load level 32,
 5 trials each: an unmitigated baseline, `loadgen` launched under `taskpolicy -c background` (a
 QoS clamp), and under `nice -n 19` (classic Unix priority demotion). Table 4 summarizes the
 results.
@@ -236,8 +235,8 @@ a generic cause, even where the numbers don't travel.
 
 ## 5. Conclusion
 
-This project set out to test a belief almost everyone holds but rarely checks: that multitasking
-slowdown means a computer needs more RAM. The evidence says otherwise. CPU-bound work slowed
+I set out to test a belief almost everyone holds but rarely checks: that multitasking slowdown
+means a computer needs more RAM. The evidence says otherwise. CPU-bound work slowed
 nearly six times under escalating background load while I/O-bound work barely moved, and once
 load passed the core count, slowdown settled into a steady ~1.43x tax beyond what simple
 time-sharing predicts, the signature of a scheduling and cache problem, not a memory one. Most
@@ -263,8 +262,8 @@ on a similar machine.
 
 ## 7. Declaration of Generative AI Use
 
-Generative AI (Claude, developed by Anthropic) was used throughout this project as a working tool,
-under the author's direction and review, in the following ways:
+I used generative AI (Claude, developed by Anthropic) throughout this project as a working tool,
+under my own direction and review, in the following ways:
 
 - Helping design and write the C benchmark programs and the shell scripts used to run the
   experiments described in Section 2.
@@ -276,11 +275,11 @@ under the author's direction and review, in the following ways:
   checked against the raw data in the linked repository.
 - Assisting with drafting and revising the prose of this manuscript.
 
-The author chose the research question, decided what to test and how, personally ran every
-experiment on their own machine, reviewed the code before executing it, and takes responsibility
-for understanding, defending, and standing behind every claim, method, and result in this paper.
-No results, references, or data in this paper were fabricated or generated without a corresponding
-real experiment; all raw data is available in the linked repository for independent verification.
+I chose the research question, decided what to test and how, personally ran every experiment on my
+own machine, reviewed the code before executing it, and take responsibility for understanding,
+defending, and standing behind every claim, method, and result in this paper. No results,
+references, or data in this paper were fabricated or generated without a corresponding real
+experiment; all raw data is available in the linked repository for independent verification.
 
 ## 8. References
 
@@ -297,7 +296,7 @@ Apple Inc. 2026. "nice(1) and renice(8) — Set or Alter Process Scheduling Prio
 Manual Pages*. Accessed November 2026.
 
 *Note: this is original empirical research, not a literature synthesis, so these references are
-the technical documentation for the tools used in Section 2 rather than an academic literature
-review. No academic sources were relied upon for the project's core claims, which rest entirely on
+the technical documentation for the tools I used in Section 2 rather than an academic literature
+review. I did not rely on academic sources for this project's core claims, which rest entirely on
 the experiments in Sections 2-3 and are independently verifiable through the repository linked in
 Section 6.*
